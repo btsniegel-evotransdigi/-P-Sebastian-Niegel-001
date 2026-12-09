@@ -18,6 +18,16 @@ ip_patch = {
         "updated_at": "2026-12-09T14:56:00",
         "jurisdictions": ["DE", "EU"]
     },
+    "versioning": {
+        "scheme": "SemVer",
+        "version_file": "VERSION",
+        "changelog": "CHANGELOG.md",
+        "bump_rules": {
+            "major": "Rechteinhaber, Lizenzen oder Vertraulichkeitsstufen ändern sich",
+            "minor": "Neue Werke, Dokumente, Agenten, Skills oder Regeln",
+            "patch": "Korrekturen ohne Bedeutungsänderung"
+        }
+    },
     "works": [
         {
             "work_id": "work-evotransdigi-system",
